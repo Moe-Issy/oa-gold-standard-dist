@@ -1,10 +1,10 @@
 {
   "name": "Gold Standard",
   "slug": "gold-standard",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "requires": "6.1",
   "requires_php": "7.4",
   "url": "https://github.com/Moe-Issy/oa-gold-standard-dist",
-  "package": "https://raw.githubusercontent.com/Moe-Issy/oa-gold-standard-dist/main/releases/gold-standard-1.2.0.zip",
-  "released": "2026-12-17T15:18:46Z"
+  "package": "https://raw.githubusercontent.com/Moe-Issy/oa-gold-standard-dist/main/releases/gold-standard-1.3.0.zip",
+  "released": "2026-12-19T22:36:53Z"
 }
